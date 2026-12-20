@@ -1,0 +1,6 @@
+[
+  { "name": "1-chase-fjord.jpg", "query": "?shot=chase&seed=1" },
+  { "name": "2-cockpit-runway.jpg", "query": "?shot=cockpit&seed=1" },
+  { "name": "3-aurora-night.jpg", "query": "?shot=aurora&seed=1" },
+  { "name": "4-landing-approach.jpg", "query": "?shot=landing&seed=1" }
+]
