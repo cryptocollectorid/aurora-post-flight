@@ -1,3 +1,7 @@
+// GLACIER POST — Aurora Run: a low-poly arctic fjord flight game flown under the aurora,
+// with three delivery missions, ring gates to thread, and landing scoring on the ice strip.
+// This entrypoint copies game/ and screenshots/ into the output directory and writes
+// dossier.json, the summary the judge reads, using the vendored make.fun library.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
@@ -21,6 +25,10 @@ import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTE
 
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+
+const ENTRY_TITLE = 'GLACIER POST — Aurora Run';
+const ENTRY_SLUG = 'best-flight-game-20261220-1200';
+console.log(`${ENTRY_TITLE} (${ENTRY_SLUG}): packing game/ + screenshots/ and writing dossier.json`);
 
 mkdirSync(out, { recursive: true });
 cpSync(join(here, 'game'), join(out, 'game'), { recursive: true });
